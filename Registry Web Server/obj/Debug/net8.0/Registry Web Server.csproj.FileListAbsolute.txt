@@ -1,0 +1,55 @@
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.RazorAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.RazorAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.staticwebassets.runtime.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Registry Web Server.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\SharedDtos.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\SharedDtos.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\scopedcss\bundle\Registry Web Server.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\scopedcss\projectbundle\Registry Web Server.bundle.scp.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets\msbuild.Registry Web Server.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets\msbuild.Registry Web Server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Registry Web Server.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Registry Web Server.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Registry Web Server.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry.C26E65B9.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\refint\Registry Web Server.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\ref\Registry Web Server.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\obj\Debug\net8.0\Registry Web Server.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Registry Web Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll

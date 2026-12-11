@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Registry Web Server.props" />
+</Project>

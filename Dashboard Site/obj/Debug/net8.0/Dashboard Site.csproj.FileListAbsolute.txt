@@ -1,0 +1,38 @@
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.AssemblyInfoInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.AssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.RazorAssemblyInfo.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.RazorAssemblyInfo.cs
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\appsettings.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.staticwebassets.runtime.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.staticwebassets.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.exe
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.deps.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.runtimeconfig.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\Dashboard Site.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\SharedDtos.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\bin\Debug\net8.0\SharedDtos.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\scopedcss\bundle\Dashboard Site.styles.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\scopedcss\projectbundle\Dashboard Site.bundle.scp.css
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets\msbuild.Dashboard Site.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets\msbuild.Dashboard Site.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets\msbuild.build.Dashboard Site.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Dashboard Site.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Dashboard Site.props
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboar.177DB918.Up2Date
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\refint\Dashboard Site.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\Dashboard Site.genruntimeconfig.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\Dashboard Site\obj\Debug\net8.0\ref\Dashboard Site.dll

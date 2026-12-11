@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Dashboard Site.props" />
+</Project>

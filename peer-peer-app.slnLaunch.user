@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Registry Web Server\\Registry Web Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Client Desktop\\Client Desktop.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Dashboard Site\\Dashboard Site.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

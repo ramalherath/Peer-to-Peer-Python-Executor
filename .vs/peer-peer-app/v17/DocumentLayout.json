@@ -1,0 +1,480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\dashboard site.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\dashboard site.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\shareddtos\\jobresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|solutionrelative:shareddtos\\jobresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\shareddtos\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|solutionrelative:shareddtos\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\shareddtos\\ijobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|solutionrelative:shareddtos\\ijobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\shareddtos\\clientinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7920785-6333-460D-B2AC-4127CEA4C4E3}|SharedDtos\\SharedDtos.csproj|solutionrelative:shareddtos\\clientinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\registry web server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\registry web server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\client desktop\\networkingworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\networkingworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\cryptoutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\cryptoutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\jobservicehost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\jobservicehost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\textencodingutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\textencodingutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\networkutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\networkutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\pythonexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\pythonexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\controllers\\jobresultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\controllers\\jobresultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\models\\jobresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\models\\jobresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\data\\swarmdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\data\\swarmdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\dashboard site\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D37BC63E-F01E-45A5-9606-EAA8A69953AC}|Dashboard Site\\Dashboard Site.csproj|solutionrelative:dashboard site\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|c:\\users\\ramal\\desktop\\sliit\\y2s2\\distributed computing\\assignment\\assignment 2\\peer-peer-app\\registry web server\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C7546CF-9BA4-449F-A770-6DF8255295F5}|Registry Web Server\\Registry Web Server.csproj|solutionrelative:registry web server\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\client desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1012B3DE-15D4-4613-92F1-122483F6EE4D}|Client Desktop\\Client Desktop.csproj|solutionrelative:client desktop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Registry Web Server",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Registry Web Server.csproj",
+              "RelativeDocumentMoniker": "Registry Web Server\\Registry Web Server.csproj",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Registry Web Server.csproj",
+              "RelativeToolTip": "Registry Web Server\\Registry Web Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T18:47:11.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard Site",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Dashboard Site.csproj",
+              "RelativeDocumentMoniker": "Dashboard Site\\Dashboard Site.csproj",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Dashboard Site.csproj",
+              "RelativeToolTip": "Dashboard Site\\Dashboard Site.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T18:47:09.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Program.cs",
+              "RelativeDocumentMoniker": "Registry Web Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Program.cs",
+              "RelativeToolTip": "Registry Web Server\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:01:33.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\appsettings.json",
+              "RelativeDocumentMoniker": "Dashboard Site\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\appsettings.json",
+              "RelativeToolTip": "Dashboard Site\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T08:47:13.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Program.cs",
+              "RelativeDocumentMoniker": "Dashboard Site\\Program.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Program.cs",
+              "RelativeToolTip": "Dashboard Site\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:47:06.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Dashboard Site\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Dashboard Site\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T08:41:44.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Dashboard Site\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Dashboard Site\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T08:39:35.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Dashboard Site\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Dashboard Site\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:38:44.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NetworkUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\NetworkUtils.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\NetworkUtils.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\NetworkUtils.cs",
+              "RelativeToolTip": "Client Desktop\\NetworkUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:34:39.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NetworkingWorker.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\NetworkingWorker.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\NetworkingWorker.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\NetworkingWorker.cs",
+              "RelativeToolTip": "Client Desktop\\NetworkingWorker.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAswAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:28:51.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Registry Web Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\appsettings.json",
+              "RelativeToolTip": "Registry Web Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T09:01:48.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Registry Web Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Registry Web Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T09:02:47.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Registry Web Server\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Registry Web Server\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T07:32:11.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Dashboard Site\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Dashboard Site\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Dashboard Site\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T07:34:41.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TextEncodingUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\TextEncodingUtils.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\TextEncodingUtils.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\TextEncodingUtils.cs",
+              "RelativeToolTip": "Client Desktop\\TextEncodingUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:33:24.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CryptoUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\CryptoUtils.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\CryptoUtils.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\CryptoUtils.cs",
+              "RelativeToolTip": "Client Desktop\\CryptoUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:32:43.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PythonExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\PythonExecutor.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\PythonExecutor.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\PythonExecutor.cs",
+              "RelativeToolTip": "Client Desktop\\PythonExecutor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:32:04.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JobServiceHost.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\JobServiceHost.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\JobServiceHost.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\JobServiceHost.cs",
+              "RelativeToolTip": "Client Desktop\\JobServiceHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:26:30.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JobResultsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Controllers\\JobResultsController.cs",
+              "RelativeDocumentMoniker": "Registry Web Server\\Controllers\\JobResultsController.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Controllers\\JobResultsController.cs",
+              "RelativeToolTip": "Registry Web Server\\Controllers\\JobResultsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:23:31.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IJobService.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\IJobService.cs",
+              "RelativeDocumentMoniker": "SharedDtos\\IJobService.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\IJobService.cs",
+              "RelativeToolTip": "SharedDtos\\IJobService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:22:33.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\JobResultDto.cs",
+              "RelativeDocumentMoniker": "SharedDtos\\JobResultDto.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\JobResultDto.cs",
+              "RelativeToolTip": "SharedDtos\\JobResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:21:12.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JobDto.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\JobDto.cs",
+              "RelativeDocumentMoniker": "SharedDtos\\JobDto.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\JobDto.cs",
+              "RelativeToolTip": "SharedDtos\\JobDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:20:29.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\ClientInfo.cs",
+              "RelativeDocumentMoniker": "SharedDtos\\ClientInfo.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\SharedDtos\\ClientInfo.cs",
+              "RelativeToolTip": "SharedDtos\\ClientInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:17:55.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Client Desktop\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\MainWindow.xaml",
+              "RelativeToolTip": "Client Desktop\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T04:54:57.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Client Desktop\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Client Desktop\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Client Desktop\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA5wEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:54:57.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "Registry Web Server\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "Registry Web Server\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:44:04.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JobResult.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Models\\JobResult.cs",
+              "RelativeDocumentMoniker": "Registry Web Server\\Models\\JobResult.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Models\\JobResult.cs",
+              "RelativeToolTip": "Registry Web Server\\Models\\JobResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:41:51.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SwarmDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Data\\SwarmDbContext.cs",
+              "RelativeDocumentMoniker": "Registry Web Server\\Data\\SwarmDbContext.cs",
+              "ToolTip": "C:\\Users\\Ramal\\Desktop\\SLIIT\\Y2S2\\Distributed computing\\Assignment\\Assignment 2\\peer-peer-app\\Registry Web Server\\Data\\SwarmDbContext.cs",
+              "RelativeToolTip": "Registry Web Server\\Data\\SwarmDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:43:12.492Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

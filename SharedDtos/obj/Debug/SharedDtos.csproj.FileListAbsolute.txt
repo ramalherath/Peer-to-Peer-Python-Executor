@@ -1,0 +1,6 @@
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\bin\Debug\SharedDtos.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\bin\Debug\SharedDtos.pdb
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\obj\Debug\SharedDtos.csproj.AssemblyReference.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\obj\Debug\SharedDtos.csproj.CoreCompileInputs.cache
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\obj\Debug\SharedDtos.dll
+C:\Users\Ramal\Desktop\SLIIT\Y2S2\Distributed computing\Assignment\Assignment 2\peer-peer-app\SharedDtos\obj\Debug\SharedDtos.pdb
